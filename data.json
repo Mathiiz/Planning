@@ -2776,7 +2776,9 @@
     "MIX_mwxupgey_08z5q": true,
     "MIX_mwz6v425_fps88": true,
     "MIX_mwz6votc_9b3q1": true,
-    "MIX_mx5vlf5h_jlngx": true
+    "MIX_mx5vlf5h_jlngx": true,
+    "M_51_mx60p1liqcge": true,
+    "MIX_mx60qa9x_78miz": true
   },
   "checks": {
     "2026-08-29": {
@@ -8609,7 +8611,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-02T11:02:49.436Z"
+    "updatedAt": "2026-12-02T11:04:13.552Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9273,6 +9275,13 @@
         "itemNum": 15,
         "mode": "revision"
       }
+    ],
+    "2026-12-02": [
+      {
+        "id": "M_51_mx60p1liqcge",
+        "itemNum": 51,
+        "mode": "revision"
+      }
     ]
   },
   "itemDoneAt": {
@@ -9732,6 +9741,18 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "M_51_mx60p1liqcge": {
+      "on": "2026-12-02",
+      "planned": "2026-12-02",
+      "itemNum": 51,
+      "mode": "revision"
+    },
+    "MIX_mx60qa9x_78miz": {
+      "on": "2026-12-02",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10026,6 +10047,19 @@
         "cat": "ped",
         "itemNums": [
           353
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-02": [
+      {
+        "id": "MIX_mx60qa9x_78miz",
+        "title": "Insuffisance rénale aiguë, maladie rénale chronique",
+        "cat": "ped",
+        "itemNums": [
+          258,
+          264,
+          348
         ],
         "mode": "revision"
       }
