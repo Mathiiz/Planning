@@ -3044,6 +3044,9 @@
     "2026-09-16": {
       "type": "repos",
       "label": "Revision ECOS stage"
+    },
+    "2026-12-01": {
+      "type": "concours_blanc"
     }
   },
   "itemOverrides": {
@@ -8397,6 +8400,90 @@
         "originalItemNum": 291,
         "dayCap": 2
       }
+    ],
+    "2026-11-30": [
+      {
+        "id": "S1_i213_o2",
+        "kind": "item",
+        "itemNum": 213,
+        "mode": "entrainement",
+        "idx": 121,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-11-30",
+        "overridden": false,
+        "originalItemNum": 213,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i62_o2",
+        "kind": "item",
+        "itemNum": 62,
+        "mode": "entrainement",
+        "idx": 122,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-11-30",
+        "overridden": false,
+        "originalItemNum": 62,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-01": [
+      {
+        "id": "S1_i119_o2",
+        "kind": "item",
+        "itemNum": 119,
+        "mode": "entrainement",
+        "idx": 123,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-01",
+        "overridden": false,
+        "originalItemNum": 119,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i187_o2",
+        "kind": "item",
+        "itemNum": 187,
+        "mode": "entrainement",
+        "idx": 124,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-01",
+        "overridden": false,
+        "originalItemNum": 187,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-02": [
+      {
+        "id": "S1_i49_o2",
+        "kind": "item",
+        "itemNum": 49,
+        "mode": "entrainement",
+        "idx": 125,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-02",
+        "overridden": false,
+        "originalItemNum": 49,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i292_o2",
+        "kind": "item",
+        "itemNum": 292,
+        "mode": "entrainement",
+        "idx": 126,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-02",
+        "overridden": false,
+        "originalItemNum": 292,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -8516,7 +8603,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-11-27T18:45:30.170Z"
+    "updatedAt": "2026-12-02T08:36:07.730Z"
   },
   "customTheme": {
     "enabled": false,
