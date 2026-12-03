@@ -8642,7 +8642,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-03T12:43:28.982Z"
+    "updatedAt": "2026-12-03T12:59:31.749Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10116,6 +10116,18 @@
         "itemNums": [
           346,
           105
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-03": [
+      {
+        "id": "MIX_mx7kahb5_iusk6",
+        "title": "Détresse respiratoire aiguë",
+        "cat": "ped",
+        "itemNums": [
+          209,
+          359
         ],
         "mode": "revision"
       }
