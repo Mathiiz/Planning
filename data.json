@@ -4007,7 +4007,9 @@
     "2026-11-27::S1_i48_o2": true,
     "2026-11-27::S1_i291_o2": true,
     "2026-12-02::S1_i49_o2": true,
-    "2026-12-02::S1_i292_o2": true
+    "2026-12-02::S1_i292_o2": true,
+    "2026-12-03::S1_i213_o2": true,
+    "2026-12-03::S1_i62_o2": true
   },
   "lcaEntries": {},
   "sddItems": [
@@ -8493,6 +8495,34 @@
         "originalItemNum": 292,
         "dayCap": 2
       }
+    ],
+    "2026-12-03": [
+      {
+        "id": "S1_i213_o2",
+        "kind": "item",
+        "itemNum": 213,
+        "mode": "entrainement",
+        "idx": 121,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-03",
+        "overridden": false,
+        "originalItemNum": 213,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i62_o2",
+        "kind": "item",
+        "itemNum": 62,
+        "mode": "entrainement",
+        "idx": 122,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-03",
+        "overridden": false,
+        "originalItemNum": 62,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -8612,7 +8642,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-02T13:09:21.508Z"
+    "updatedAt": "2026-12-03T12:43:28.982Z"
   },
   "customTheme": {
     "enabled": false,
