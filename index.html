@@ -1503,7 +1503,9 @@ async function loadData(){
 }
 
 // Sauvegarde complete avec notification synchro
+let dataRev = 0; // incrémenté à chaque modification locale (détecte les éditions pendant une synchro GitHub)
 async function saveData(){
+  dataRev++;
   ensureDataMeta(DATA);
   DATA._meta.updatedAt = new Date().toISOString();
   try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(DATA)); }catch(e){}
@@ -1513,6 +1515,7 @@ async function saveData(){
 
 // Sauvegarde silencieuse (sans declencher de re-rendu d'interface destructeur)
 function saveDataQuiet(){
+  dataRev++;
   ensureDataMeta(DATA);
   DATA._meta.updatedAt = new Date().toISOString();
   try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(DATA)); }catch(e){}
@@ -1882,6 +1885,8 @@ async function githubSyncNow(){
         return;
       }
 
+      const revAtMerge = dataRev;
+      const localAtMerge = JSON.parse(JSON.stringify(DATA));
       const hadSnapshot = hasGhSnapshot();
       const merged = remoteData
         ? (hadSnapshot ? mergeData(remoteData, DATA, getGhSnapshot()) : connectMergeData(remoteData, DATA))
@@ -1897,10 +1902,18 @@ async function githubSyncNow(){
       if(res.ok){
         const j = await res.json();
         ghSha = j.content ? j.content.sha : null;
-        const dataChanged = JSON.stringify(merged) !== JSON.stringify(DATA);
-        DATA = ensureDataMeta(merged);
+        // Si l'utilisateur a modifié le planning pendant l'envoi (ajout d'item, de chapitre...),
+        // on réapplique ses modifications par-dessus la version fusionnée au lieu de les écraser.
+        let finalData = merged;
+        const editedDuringSync = dataRev !== revAtMerge;
+        if(editedDuringSync){
+          finalData = mergeData(merged, DATA, localAtMerge);
+          ghSavePending = true; // renvoyer ces modifications juste après
+        }
+        const dataChanged = JSON.stringify(finalData) !== JSON.stringify(DATA);
+        DATA = ensureDataMeta(finalData);
         DATA._meta.updatedAt = latestIsoTimestamp(dataUpdatedAt(remoteData), dataUpdatedAt(DATA)) || new Date().toISOString();
-        setGhSnapshot(DATA);
+        setGhSnapshot(editedDuringSync ? merged : DATA);
         try{ localStorage.setItem(STORAGE_KEY, JSON.stringify(DATA)); }catch(e){}
         
         // N'efface pas les champs de saisie actifs si l'utilisateur ecrit
