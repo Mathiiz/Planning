@@ -1823,7 +1823,7 @@ async function githubLoadData(){
   if(!cfg || !cfg.token || !cfg.owner || !cfg.repo) return null;
   try{
     setGithubStatus('Chargement distant…');
-    const res = await fetch(ghContentsUrl(cfg) + '?ref=' + encodeURIComponent(cfg.branch||'main'), { headers: ghHeaders(cfg) });
+    const res = await fetch(ghContentsUrl(cfg) + '?ref=' + encodeURIComponent(cfg.branch||'main') + '&_=' + Date.now(), { headers: ghHeaders(cfg), cache: 'no-store' });
     if(res.status===404){ setGithubStatus('Dépôt prêt (première sauvegarde)'); return null; }
     if(!res.ok){ setGithubStatus('Erreur connexion (' + res.status + ')'); return null; }
     const j = await res.json();
@@ -1869,7 +1869,7 @@ async function githubSyncNow(){
     for(let attempt=0; attempt<2; attempt++){
       let remoteData = null, sha;
       try{
-        const r = await fetch(ghContentsUrl(cfg) + '?ref=' + encodeURIComponent(cfg.branch||'main'), { headers: ghHeaders(cfg) });
+        const r = await fetch(ghContentsUrl(cfg) + '?ref=' + encodeURIComponent(cfg.branch||'main') + '&_=' + Date.now(), { headers: ghHeaders(cfg), cache: 'no-store' });
         if(r.ok){
           const j = await r.json();
           sha = j.sha;
