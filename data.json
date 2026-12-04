@@ -2783,7 +2783,8 @@
     "MIX_mx6579p9_zdnkw": true,
     "M_56_mx7kej480cz6": true,
     "M_73_mx82dq4boxap": true,
-    "MIX_mx7kahb5_iusk6": true
+    "MIX_mx7kahb5_iusk6": true,
+    "MIX_mx8y1hrh_pku1h": true
   },
   "checks": {
     "2026-08-29": {
@@ -8676,7 +8677,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-04T10:52:09.942Z"
+    "updatedAt": "2026-12-04T12:12:15.471Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9866,6 +9867,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mx8y1hrh_pku1h": {
+      "on": "2026-12-04",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10204,6 +10211,17 @@
         "itemNums": [
           209,
           359
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-04": [
+      {
+        "id": "MIX_mx8y1hrh_pku1h",
+        "title": "Toux chez l'enfant",
+        "cat": "ped",
+        "itemNums": [
+          204
         ],
         "mode": "revision"
       }
