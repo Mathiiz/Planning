@@ -8677,7 +8677,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-04T13:51:31.782Z"
+    "updatedAt": "2026-12-04T14:21:43.404Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10235,6 +10235,15 @@
         "cat": "ped",
         "itemNums": [
           204
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mx92o19l_5pgtj",
+        "title": "Bronchiolite aiguë du nourrisson",
+        "cat": "ped",
+        "itemNums": [
+          154
         ],
         "mode": "revision"
       }
