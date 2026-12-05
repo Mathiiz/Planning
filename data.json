@@ -8680,7 +8680,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-05T14:19:15.830Z"
+    "updatedAt": "2026-12-05T14:22:39.072Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9260,6 +9260,12 @@
       "s": 1
     },
     "2026-12-03": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-04": {
       "r": 0,
       "l": 0,
       "f": 0,
@@ -10273,6 +10279,19 @@
         "title": "Asthme",
         "cat": "ped",
         "itemNums": [
+          188
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-05": [
+      {
+        "id": "MIX_mxai52vt_01ns6",
+        "title": "Hypersensibilités et allergies",
+        "cat": "ped",
+        "itemNums": [
+          186,
+          332,
           188
         ],
         "mode": "revision"
