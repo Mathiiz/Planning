@@ -2789,7 +2789,8 @@
     "MIX_mx94lglu_xsdkd": true,
     "M_74_mx91l7emwpq3": true,
     "MIX_mxai52vt_01ns6": true,
-    "MIX_mxas9v1p_7hywz": true
+    "MIX_mxas9v1p_7hywz": true,
+    "MIX_mxaxww7i_kxeik": true
   },
   "checks": {
     "2026-08-29": {
@@ -8682,7 +8683,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-05T21:43:28.381Z"
+    "updatedAt": "2026-12-05T21:44:12.981Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9927,6 +9928,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxaxww7i_kxeik": {
+      "on": "2026-12-05",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10316,6 +10323,15 @@
         "cat": "ped",
         "itemNums": [
           154
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxaxww7i_kxeik",
+        "title": "Le handicap psychique",
+        "cat": "psy",
+        "itemNums": [
+          121
         ],
         "mode": "revision"
       }
