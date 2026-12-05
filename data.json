@@ -8682,7 +8682,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-05T21:42:20.630Z"
+    "updatedAt": "2026-12-05T21:43:28.381Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10307,6 +10307,15 @@
           186,
           332,
           188
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxaxvzaw_et8x0",
+        "title": "Pneumonies aiguës communautaires",
+        "cat": "ped",
+        "itemNums": [
+          154
         ],
         "mode": "revision"
       }
