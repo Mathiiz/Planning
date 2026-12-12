@@ -2799,7 +2799,8 @@
     "MIX_mxk7ycos_liysw": true,
     "MIX_mxk7zy9i_3b2oa": true,
     "MIX_mxk80mtu_4zocf": true,
-    "MIX_mxk81dhw_alxqj": true
+    "MIX_mxk81dhw_alxqj": true,
+    "MIX_mxkd0byy_25id2": true
   },
   "checks": {
     "2026-08-29": {
@@ -8846,7 +8847,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:38:34.234Z"
+    "updatedAt": "2026-12-12T11:56:42.300Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10193,6 +10194,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxkd0byy_25id2": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10672,6 +10679,17 @@
         "itemNums": [
           157,
           332
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-12": [
+      {
+        "id": "MIX_mxkd0byy_25id2",
+        "title": "État confusionnel et trouble de conscience",
+        "cat": "ped",
+        "itemNums": [
+          343
         ],
         "mode": "revision"
       }
