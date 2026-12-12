@@ -8847,7 +8847,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T11:56:42.300Z"
+    "updatedAt": "2026-12-12T11:56:58.859Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10690,6 +10690,15 @@
         "cat": "ped",
         "itemNums": [
           343
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxkd0pk7_k29pj",
+        "title": "Principales intoxications aiguës",
+        "cat": "ped",
+        "itemNums": [
+          337
         ],
         "mode": "revision"
       }
