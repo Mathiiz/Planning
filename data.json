@@ -2796,7 +2796,8 @@
     "MIX_mxk7vc8f_ffrzp": true,
     "MIX_mxk7vzvl_5sojm": true,
     "MIX_mxk7wwlc_82sez": true,
-    "MIX_mxk7ycos_liysw": true
+    "MIX_mxk7ycos_liysw": true,
+    "MIX_mxk7zy9i_3b2oa": true
   },
   "checks": {
     "2026-08-29": {
@@ -8835,7 +8836,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:35:46.714Z"
+    "updatedAt": "2026-12-12T09:36:27.068Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10164,6 +10165,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7zy9i_3b2oa": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10611,6 +10618,19 @@
         "cat": "ped",
         "itemNums": [
           238
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-09": [
+      {
+        "id": "MIX_mxk7zy9i_3b2oa",
+        "title": "Reconnaître la gravité d'un enfant malade. Arrêt cardiorespiratoire",
+        "cat": "ped",
+        "itemNums": [
+          359,
+          332,
+          331
         ],
         "mode": "revision"
       }
