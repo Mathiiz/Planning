@@ -2791,7 +2791,8 @@
     "MIX_mxai52vt_01ns6": true,
     "MIX_mxas9v1p_7hywz": true,
     "MIX_mxaxww7i_kxeik": true,
-    "MIX_mxaxvzaw_et8x0": true
+    "MIX_mxaxvzaw_et8x0": true,
+    "MIX_mxk7umah_0g46t": true
   },
   "checks": {
     "2026-08-29": {
@@ -8826,7 +8827,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:31:50.047Z"
+    "updatedAt": "2026-12-12T09:32:19.387Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9428,6 +9429,36 @@
       "l": 2,
       "f": 0,
       "s": 0
+    },
+    "2026-12-07": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-08": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-09": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-10": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
+    },
+    "2026-12-11": {
+      "r": 0,
+      "l": 0,
+      "f": 0,
+      "s": 1
     }
   },
   "pinResetV1": true,
@@ -10095,6 +10126,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7umah_0g46t": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10493,6 +10530,17 @@
         "cat": "psy",
         "itemNums": [
           121
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-07": [
+      {
+        "id": "MIX_mxk7umah_0g46t",
+        "title": "Opacités et masses intra-thoraciques",
+        "cat": "ped",
+        "itemNums": [
+          207
         ],
         "mode": "revision"
       }
