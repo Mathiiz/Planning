@@ -2793,7 +2793,8 @@
     "MIX_mxaxww7i_kxeik": true,
     "MIX_mxaxvzaw_et8x0": true,
     "MIX_mxk7umah_0g46t": true,
-    "MIX_mxk7vc8f_ffrzp": true
+    "MIX_mxk7vc8f_ffrzp": true,
+    "MIX_mxk7vzvl_5sojm": true
   },
   "checks": {
     "2026-08-29": {
@@ -8828,7 +8829,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:32:52.294Z"
+    "updatedAt": "2026-12-12T09:33:22.268Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10139,6 +10140,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7vzvl_5sojm": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10557,6 +10564,15 @@
         "cat": "ped",
         "itemNums": [
           159
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxk7vzvl_5sojm",
+        "title": "Troubles du sommeil de l'enfant",
+        "cat": "ped",
+        "itemNums": [
+          110
         ],
         "mode": "revision"
       }
