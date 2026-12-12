@@ -4028,7 +4028,9 @@
     "2026-12-04::S1_i119_o2": true,
     "2026-12-04::S1_i187_o2": true,
     "2026-12-07::S1_i214_o2": true,
-    "2026-12-07::S1_i63_o2": true
+    "2026-12-07::S1_i63_o2": true,
+    "2026-12-08::S1_i120_o2": true,
+    "2026-12-08::S1_i188_o2": true
   },
   "lcaEntries": {},
   "sddItems": [
@@ -8829,7 +8831,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:33:22.268Z"
+    "updatedAt": "2026-12-12T09:33:31.631Z"
   },
   "customTheme": {
     "enabled": false,
