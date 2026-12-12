@@ -2795,7 +2795,8 @@
     "MIX_mxk7umah_0g46t": true,
     "MIX_mxk7vc8f_ffrzp": true,
     "MIX_mxk7vzvl_5sojm": true,
-    "MIX_mxk7wwlc_82sez": true
+    "MIX_mxk7wwlc_82sez": true,
+    "MIX_mxk7ycos_liysw": true
   },
   "checks": {
     "2026-08-29": {
@@ -8832,7 +8833,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:34:06.406Z"
+    "updatedAt": "2026-12-12T09:35:13.268Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10155,6 +10156,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7ycos_liysw": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10593,6 +10600,15 @@
         "cat": "ped",
         "itemNums": [
           45
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxk7ycos_liysw",
+        "title": "Souffle cardiaque chez l'enfant",
+        "cat": "ped",
+        "itemNums": [
+          238
         ],
         "mode": "revision"
       }
