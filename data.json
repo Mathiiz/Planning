@@ -2798,7 +2798,8 @@
     "MIX_mxk7wwlc_82sez": true,
     "MIX_mxk7ycos_liysw": true,
     "MIX_mxk7zy9i_3b2oa": true,
-    "MIX_mxk80mtu_4zocf": true
+    "MIX_mxk80mtu_4zocf": true,
+    "MIX_mxk81dhw_alxqj": true
   },
   "checks": {
     "2026-08-29": {
@@ -8837,7 +8838,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:36:58.554Z"
+    "updatedAt": "2026-12-12T09:37:33.367Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10178,6 +10179,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk81dhw_alxqj": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10647,6 +10654,16 @@
         "cat": "ped",
         "itemNums": [
           345
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxk81dhw_alxqj",
+        "title": "Choc septique",
+        "cat": "ped",
+        "itemNums": [
+          157,
+          332
         ],
         "mode": "revision"
       }
