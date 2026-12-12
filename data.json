@@ -2794,7 +2794,8 @@
     "MIX_mxaxvzaw_et8x0": true,
     "MIX_mxk7umah_0g46t": true,
     "MIX_mxk7vc8f_ffrzp": true,
-    "MIX_mxk7vzvl_5sojm": true
+    "MIX_mxk7vzvl_5sojm": true,
+    "MIX_mxk7wwlc_82sez": true
   },
   "checks": {
     "2026-08-29": {
@@ -8831,7 +8832,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:33:31.631Z"
+    "updatedAt": "2026-12-12T09:34:06.406Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10148,6 +10149,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7wwlc_82sez": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10575,6 +10582,17 @@
         "cat": "ped",
         "itemNums": [
           110
+        ],
+        "mode": "revision"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "id": "MIX_mxk7wwlc_82sez",
+        "title": "Spécificités des maladies génétiques : la mucoviscidose",
+        "cat": "ped",
+        "itemNums": [
+          45
         ],
         "mode": "revision"
       }
