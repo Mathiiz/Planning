@@ -4023,7 +4023,9 @@
     "2026-12-03::S1_i213_o2": true,
     "2026-12-03::S1_i62_o2": true,
     "2026-12-04::S1_i119_o2": true,
-    "2026-12-04::S1_i187_o2": true
+    "2026-12-04::S1_i187_o2": true,
+    "2026-12-07::S1_i214_o2": true,
+    "2026-12-07::S1_i63_o2": true
   },
   "lcaEntries": {},
   "sddItems": [
@@ -8565,6 +8567,146 @@
         "originalItemNum": 187,
         "dayCap": 2
       }
+    ],
+    "2026-12-08": [
+      {
+        "id": "S1_i120_o2",
+        "kind": "item",
+        "itemNum": 120,
+        "mode": "entrainement",
+        "idx": 129,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-08",
+        "overridden": false,
+        "originalItemNum": 120,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i188_o2",
+        "kind": "item",
+        "itemNum": 188,
+        "mode": "entrainement",
+        "idx": 130,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-08",
+        "overridden": false,
+        "originalItemNum": 188,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-09": [
+      {
+        "id": "S1_i50_o2",
+        "kind": "item",
+        "itemNum": 50,
+        "mode": "entrainement",
+        "idx": 131,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-09",
+        "overridden": false,
+        "originalItemNum": 50,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i293_o2",
+        "kind": "item",
+        "itemNum": 293,
+        "mode": "entrainement",
+        "idx": 132,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-09",
+        "overridden": false,
+        "originalItemNum": 293,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-10": [
+      {
+        "id": "S1_i215_o2",
+        "kind": "item",
+        "itemNum": 215,
+        "mode": "entrainement",
+        "idx": 133,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-10",
+        "overridden": false,
+        "originalItemNum": 215,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i121_o2",
+        "kind": "item",
+        "itemNum": 121,
+        "mode": "entrainement",
+        "idx": 134,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-10",
+        "overridden": false,
+        "originalItemNum": 121,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-11": [
+      {
+        "id": "S1_i294_o2",
+        "kind": "item",
+        "itemNum": 294,
+        "mode": "entrainement",
+        "idx": 135,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-11",
+        "overridden": false,
+        "originalItemNum": 294,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i216_o2",
+        "kind": "item",
+        "itemNum": 217,
+        "mode": "entrainement",
+        "idx": 136,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-11",
+        "overridden": true,
+        "originalItemNum": 216,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-07": [
+      {
+        "id": "S1_i214_o2",
+        "kind": "item",
+        "itemNum": 125,
+        "mode": "entrainement",
+        "idx": 127,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-07",
+        "overridden": true,
+        "originalItemNum": 214,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i63_o2",
+        "kind": "item",
+        "itemNum": 69,
+        "mode": "entrainement",
+        "idx": 128,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-07",
+        "overridden": true,
+        "originalItemNum": 63,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -8684,7 +8826,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-05T22:22:05.580Z"
+    "updatedAt": "2026-12-12T09:31:50.047Z"
   },
   "customTheme": {
     "enabled": false,
@@ -9274,6 +9416,18 @@
       "l": 0,
       "f": 0,
       "s": 1
+    },
+    "2026-12-05": {
+      "r": 0,
+      "l": 0,
+      "f": 2,
+      "s": 0
+    },
+    "2026-12-06": {
+      "r": 0,
+      "l": 2,
+      "f": 0,
+      "s": 0
     }
   },
   "pinResetV1": true,
