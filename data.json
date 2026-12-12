@@ -2792,7 +2792,8 @@
     "MIX_mxas9v1p_7hywz": true,
     "MIX_mxaxww7i_kxeik": true,
     "MIX_mxaxvzaw_et8x0": true,
-    "MIX_mxk7umah_0g46t": true
+    "MIX_mxk7umah_0g46t": true,
+    "MIX_mxk7vc8f_ffrzp": true
   },
   "checks": {
     "2026-08-29": {
@@ -8827,7 +8828,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:32:19.387Z"
+    "updatedAt": "2026-12-12T09:32:52.294Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10132,6 +10133,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxk7vc8f_ffrzp": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10541,6 +10548,15 @@
         "cat": "ped",
         "itemNums": [
           207
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxk7vc8f_ffrzp",
+        "title": "Tuberculose de l'enfant",
+        "cat": "ped",
+        "itemNums": [
+          159
         ],
         "mode": "revision"
       }
