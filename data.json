@@ -2801,7 +2801,8 @@
     "MIX_mxk80mtu_4zocf": true,
     "MIX_mxk81dhw_alxqj": true,
     "MIX_mxkd0byy_25id2": true,
-    "MIX_mxkd0pk7_k29pj": true
+    "MIX_mxkd0pk7_k29pj": true,
+    "MIX_mxkjdi0i_su9v7": true
   },
   "checks": {
     "2026-08-29": {
@@ -8848,7 +8849,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T14:54:14.605Z"
+    "updatedAt": "2026-12-12T14:54:55.067Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10207,6 +10208,12 @@
       "planned": null,
       "itemNum": null,
       "mode": "revision"
+    },
+    "MIX_mxkjdi0i_su9v7": {
+      "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
     }
   },
   "itemsCatRefV": 1,
@@ -10706,6 +10713,16 @@
         "cat": "ped",
         "itemNums": [
           337
+        ],
+        "mode": "revision"
+      },
+      {
+        "id": "MIX_mxkjdi0i_su9v7",
+        "title": "Boiteries et infections ostéoarticulaires",
+        "cat": "ped",
+        "itemNums": [
+          54,
+          156
         ],
         "mode": "revision"
       }
