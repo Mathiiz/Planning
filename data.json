@@ -3078,6 +3078,10 @@
     "2026-12-10": {
       "type": "autre",
       "label": "EGFRM"
+    },
+    "2026-12-11": {
+      "type": "autre",
+      "label": "EGFRM"
     }
   },
   "itemOverrides": {
@@ -8842,7 +8846,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T09:38:21.187Z"
+    "updatedAt": "2026-12-12T09:38:34.234Z"
   },
   "customTheme": {
     "enabled": false,
