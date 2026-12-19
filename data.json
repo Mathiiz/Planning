@@ -2802,7 +2802,8 @@
     "MIX_mxk81dhw_alxqj": true,
     "MIX_mxkd0byy_25id2": true,
     "MIX_mxkd0pk7_k29pj": true,
-    "MIX_mxkjdi0i_su9v7": true
+    "MIX_mxkjdi0i_su9v7": true,
+    "MIX_mxkjfiyc_tupzu": true
   },
   "checks": {
     "2026-08-29": {
@@ -8730,6 +8731,146 @@
         "originalItemNum": 63,
         "dayCap": 2
       }
+    ],
+    "2026-12-14": [
+      {
+        "id": "S1_i215_o2",
+        "kind": "item",
+        "itemNum": 215,
+        "mode": "entrainement",
+        "idx": 133,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-14",
+        "overridden": false,
+        "originalItemNum": 215,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i121_o2",
+        "kind": "item",
+        "itemNum": 121,
+        "mode": "entrainement",
+        "idx": 134,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-14",
+        "overridden": false,
+        "originalItemNum": 121,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-15": [
+      {
+        "id": "S1_i294_o2",
+        "kind": "item",
+        "itemNum": 294,
+        "mode": "entrainement",
+        "idx": 135,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-15",
+        "overridden": false,
+        "originalItemNum": 294,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i216_o2",
+        "kind": "item",
+        "itemNum": 217,
+        "mode": "entrainement",
+        "idx": 136,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-15",
+        "overridden": true,
+        "originalItemNum": 216,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-16": [
+      {
+        "id": "S1_i64_o2",
+        "kind": "item",
+        "itemNum": 71,
+        "mode": "entrainement",
+        "idx": 137,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-16",
+        "overridden": true,
+        "originalItemNum": 64,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i189_o2",
+        "kind": "item",
+        "itemNum": 189,
+        "mode": "entrainement",
+        "idx": 138,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-16",
+        "overridden": false,
+        "originalItemNum": 189,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-17": [
+      {
+        "id": "S1_i51_o2",
+        "kind": "item",
+        "itemNum": 51,
+        "mode": "entrainement",
+        "idx": 139,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-17",
+        "overridden": false,
+        "originalItemNum": 51,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i122_o2",
+        "kind": "item",
+        "itemNum": 122,
+        "mode": "entrainement",
+        "idx": 140,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-17",
+        "overridden": false,
+        "originalItemNum": 122,
+        "dayCap": 2
+      }
+    ],
+    "2026-12-18": [
+      {
+        "id": "S1_i295_o2",
+        "kind": "item",
+        "itemNum": 295,
+        "mode": "entrainement",
+        "idx": 141,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-18",
+        "overridden": false,
+        "originalItemNum": 295,
+        "dayCap": 2
+      },
+      {
+        "id": "S1_i217_o2",
+        "kind": "item",
+        "itemNum": 217,
+        "mode": "entrainement",
+        "idx": 142,
+        "idxKnown": true,
+        "phase": "S1",
+        "iso": "2026-12-18",
+        "overridden": false,
+        "originalItemNum": 217,
+        "dayCap": 2
+      }
     ]
   },
   "queueFreeze": {
@@ -8849,7 +8990,7 @@
   },
   "_meta": {
     "schemaVersion": 4,
-    "updatedAt": "2026-12-12T14:56:27.834Z"
+    "updatedAt": "2026-12-19T14:40:23.935Z"
   },
   "customTheme": {
     "enabled": false,
@@ -10211,6 +10352,12 @@
     },
     "MIX_mxkjdi0i_su9v7": {
       "on": "2026-12-12",
+      "planned": null,
+      "itemNum": null,
+      "mode": "revision"
+    },
+    "MIX_mxkjfiyc_tupzu": {
+      "on": "2026-12-19",
       "planned": null,
       "itemNum": null,
       "mode": "revision"
